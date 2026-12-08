@@ -1,0 +1,8 @@
+SHOP-TXT	1
+IDS	2	3	0	0
+USER	1	admin	ADMIN	0	admin123
+USER	2	buyer	BUYER	100000	123456
+PRODUCT	1	Java学习笔记本	A5方格笔记本，适合记录课堂重点。	1290	50	1	0	default-notebook.png
+PRODUCT	2	无线鼠标	办公学习使用的基础款无线鼠标。	5990	20	1	0	default-mouse.png
+PRODUCT	3	中性笔套装	黑色中性笔，10支装。	1990	60	1	0	default-pens.png
+END

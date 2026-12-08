@@ -1,0 +1,4 @@
+/bin/
+/data/*.lock
+/data/.shop-*.tmp
+/.idea/workspace.xml
