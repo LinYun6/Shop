@@ -8,6 +8,8 @@ shop은 Java로 만든 로컬 쇼핑몰 과제 프로젝트입니다. 구매자�
 
 [中文](./README.md) | **한국어**
 
+**YouTube**:https://youtu.be/3My1DxLLK0I
+
 </div>
 
 ## 주요 기능
