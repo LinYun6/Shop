@@ -8,7 +8,7 @@ AI所编写内容和项目选题理由、相关研究、程序设计、程序实
 
 **Language：** **中文**  | [한국어](./README_KR.md)
 
-**YouTube**:[https://youtu.be/3My1DxLLK0I](https://youtu.be/3DpD226zHI4)
+**YouTube**:[https://youtu.be/3DpD226zHI4](https://youtu.be/3DpD226zHI4)
 
 </div>
 
